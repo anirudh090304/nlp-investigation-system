@@ -1,0 +1,119 @@
+{
+ "rows": [
+  {
+   "doc": "unctad_rmt_2024",
+   "gold": "background",
+   "pred": "waterway",
+   "maj": "waterway",
+   "chunk_acc": 0.23450586264656617,
+   "n": 597
+  },
+  {
+   "doc": "wiki_Bab-el-Mandeb",
+   "gold": "waterway",
+   "pred": "incident",
+   "maj": "background",
+   "chunk_acc": 0.39285714285714285,
+   "n": 28
+  },
+  {
+   "doc": "wiki_Bosphorus",
+   "gold": "waterway",
+   "pred": "waterway",
+   "maj": "background",
+   "chunk_acc": 0.7142857142857143,
+   "n": 56
+  },
+  {
+   "doc": "wiki_Cape_of_Good_Hope",
+   "gold": "waterway",
+   "pred": "waterway",
+   "maj": "background",
+   "chunk_acc": 0.48484848484848486,
+   "n": 33
+  },
+  {
+   "doc": "wiki_Container_ship",
+   "gold": "background",
+   "pred": "background",
+   "maj": "background",
+   "chunk_acc": 0.6625,
+   "n": 80
+  },
+  {
+   "doc": "wiki_Ever_Given",
+   "gold": "incident",
+   "pred": "waterway",
+   "maj": "background",
+   "chunk_acc": 0.0,
+   "n": 14
+  },
+  {
+   "doc": "wiki_Hapag-Lloyd",
+   "gold": "company",
+   "pred": "background",
+   "maj": "background",
+   "chunk_acc": 0.325,
+   "n": 40
+  },
+  {
+   "doc": "wiki_Houthi_attacks_on_commercial_vessels",
+   "gold": "incident",
+   "pred": "incident",
+   "maj": "background",
+   "chunk_acc": 0.8431372549019608,
+   "n": 102
+  },
+  {
+   "doc": "wiki_Maersk",
+   "gold": "company",
+   "pred": "background",
+   "maj": "background",
+   "chunk_acc": 0.046511627906976744,
+   "n": 86
+  },
+  {
+   "doc": "wiki_Mediterranean_Shipping_Company",
+   "gold": "company",
+   "pred": "background",
+   "maj": "background",
+   "chunk_acc": 0.19298245614035087,
+   "n": 57
+  },
+  {
+   "doc": "wiki_Panama_Canal",
+   "gold": "waterway",
+   "pred": "background",
+   "maj": "background",
+   "chunk_acc": 0.35877862595419846,
+   "n": 131
+  },
+  {
+   "doc": "wiki_Red_Sea_crisis",
+   "gold": "incident",
+   "pred": "waterway",
+   "maj": "background",
+   "chunk_acc": 0.3472222222222222,
+   "n": 72
+  },
+  {
+   "doc": "wiki_Suez_Canal",
+   "gold": "waterway",
+   "pred": "waterway",
+   "maj": "background",
+   "chunk_acc": 0.8504672897196262,
+   "n": 107
+  },
+  {
+   "doc": "wiki_Supply_chain",
+   "gold": "background",
+   "pred": "background",
+   "maj": "background",
+   "chunk_acc": 1.0,
+   "n": 39
+  }
+ ],
+ "doc_accuracy": 0.42857142857142855,
+ "chunk_accuracy": 0.39944521497919555,
+ "majority_baseline": 0.14285714285714285
+}

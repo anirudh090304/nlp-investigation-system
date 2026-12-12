@@ -1,0 +1,24 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 3266.57it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/105 [00:00<?, ?it/s]Loading weights:  20%|##        | 21/105 [00:00<00:00, 201.54it/s]Loading weights: 100%|##########| 105/105 [00:00<00:00, 770.22it/s]
+verifier v2 | thresholds used: {'tau_e': 0.7, 'tau_c': 0.3, 'lex': 0.6, 'tau_a': 0.55}
+
+=== verifier v2, split=fresh, claims=20 (true/false/fabricated: 5/5/0) ===
+| setting | variant | n | precision | recall | F1 | bad claims rejected |
+|---|---|---|---|---|---|---|
+| retrieved | nli-only | 20 | 0.75 | 0.9 | 0.818 | 0.7 |
+| retrieved | rules-only | 20 | 0.833 | 1.0 | 0.909 | 0.8 |
+| retrieved | full | 20 | 0.9 | 0.9 | 0.9 | 0.9 |
+
+FALSE-claim rejection by fault type (full verifier, oracle context):
+  date       rejected 1/1
+  direction  rejected 0/1
+  entity     rejected 3/3
+  fabricated rejected 1/1
+  number     rejected 2/2
+  year       rejected 2/2
+
+(fresh claims: no abstention evaluation)
+
+
+wrote results/verifier_fresh_v2.csv and results/verifier_errors_fresh_v2.md

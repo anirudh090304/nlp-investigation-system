@@ -1,0 +1,25 @@
+{
+ "preset": "light_dense",
+ "weights": {
+  "exact": [
+   1,
+   0.25,
+   0
+  ],
+  "temporal": [
+   1,
+   0.25,
+   0
+  ],
+  "relational": [
+   1,
+   0.25,
+   0
+  ],
+  "semantic": [
+   1,
+   0.25,
+   0
+  ]
+ }
+}

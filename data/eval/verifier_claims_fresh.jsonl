@@ -1,0 +1,20 @@
+{"claim": "The Suez Canal was nationalised by Gamal Abdel Nasser in 1956.", "label": true, "fault": "-"}
+{"claim": "The Suez Canal was closed from 1967 to 1975.", "label": true, "fault": "-"}
+{"claim": "The New Suez Canal expansion opened in 2015.", "label": true, "fault": "-"}
+{"claim": "The Panama Canal was handed over to Panama in 1999.", "label": true, "fault": "-"}
+{"claim": "The expanded Panama Canal locks opened in 2016.", "label": true, "fault": "-"}
+{"claim": "The Bosphorus connects the Black Sea and the Sea of Marmara.", "label": true, "fault": "-"}
+{"claim": "Bartolomeu Dias rounded the Cape of Good Hope in 1488.", "label": true, "fault": "-"}
+{"claim": "The Houthis hijacked the Galaxy Leader in November 2023.", "label": true, "fault": "-"}
+{"claim": "Hapag-Lloyd is headquartered in Hamburg.", "label": true, "fault": "-"}
+{"claim": "MSC is headquartered in Geneva.", "label": true, "fault": "-"}
+{"claim": "The Suez Canal was nationalised by Gamal Abdel Nasser in 1965.", "label": false, "fault": "year"}
+{"claim": "The Suez Canal was closed from 1967 to 1985.", "label": false, "fault": "year"}
+{"claim": "The Panama Canal was handed over to Colombia in 1999.", "label": false, "fault": "entity"}
+{"claim": "The Bosphorus connects the Black Sea and the Caspian Sea.", "label": false, "fault": "entity"}
+{"claim": "The Suez Canal is about 393 km long.", "label": false, "fault": "number"}
+{"claim": "The Houthis hijacked the Galaxy Leader in November 2021.", "label": false, "fault": "date"}
+{"claim": "Hapag-Lloyd is headquartered in Copenhagen.", "label": false, "fault": "entity"}
+{"claim": "The Panama Canal was handed over by Panama to the United States in 1999.", "label": false, "fault": "direction"}
+{"claim": "The Houthis sank the Ever Given in the Red Sea in 2024.", "label": false, "fault": "fabricated"}
+{"claim": "The Panama Canal is about 182 km long.", "label": false, "fault": "number"}

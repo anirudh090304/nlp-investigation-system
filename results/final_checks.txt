@@ -1,0 +1,59 @@
+| document | gold | predicted (held out) | majority baseline | chunk accuracy |
+|---|---|---|---|---|
+| unctad_rmt_2024 | background | waterway  <-- wrong | waterway | 0.23 |
+| wiki_Bab-el-Mandeb | waterway | incident  <-- wrong | background | 0.39 |
+| wiki_Bosphorus | waterway | waterway | background | 0.71 |
+| wiki_Cape_of_Good_Hope | waterway | waterway | background | 0.48 |
+| wiki_Container_ship | background | background | background | 0.66 |
+| wiki_Ever_Given | incident | waterway  <-- wrong | background | 0.00 |
+| wiki_Hapag-Lloyd | company | background  <-- wrong | background | 0.33 |
+| wiki_Houthi_attacks_on_commercial_vessels | incident | incident | background | 0.84 |
+| wiki_Maersk | company | background  <-- wrong | background | 0.05 |
+| wiki_Mediterranean_Shipping_Company | company | background  <-- wrong | background | 0.19 |
+| wiki_Panama_Canal | waterway | background  <-- wrong | background | 0.36 |
+| wiki_Red_Sea_crisis | incident | waterway  <-- wrong | background | 0.35 |
+| wiki_Suez_Canal | waterway | waterway | background | 0.85 |
+| wiki_Supply_chain | background | background | background | 1.00 |
+
+leave-one-page-out: page accuracy 0.429 (majority baseline 0.143), chunk accuracy 0.399, n=14 pages
+final model (trained on all documents) saved to artifacts/doc_clf.pkl
+| id | gold triple | rule-based output | match |
+|---|---|---|---|
+| E06 | Ever Given owned_by Shoei Kisen Kaisha | [('Ever Given', 'owned_by', 'Shoei Kisen Kaisha'), ('Ever Given', 'operated_by', 'Evergreen Marine')] | yes |
+| R01 | Al-Jasrah owned_by Hapag Lloyd | [('Al-Jasrah', 'owned_by', 'Hapag Lloyd')] | yes |
+| R02 | Ever Given operated_by Evergreen Marine | [('Ever Given', 'owned_by', 'Shoei Kisen Kaisha'), ('Ever Given', 'operated_by', 'Evergreen Marine')] | yes |
+| R04 | Houthi backed_by Iran | [('Houthi', 'backed_by', 'Iran')] | yes |
+| R06 | Maersk Hangzhou owned_by A.P. Moller Singapore Pte. Ltd | [('Maersk Hangzhou', 'owned_by', 'A.P. Moller Singapore Pte. Ltd')] | yes |
+| R07 | Hapag-Lloyd acquired Spinelli Group | [('Hapag-Lloyd', 'acquired', 'Spinelli Group')] | yes |
+| R08 | Mediterranean Shipping Company founded_by Gianluigi Aponte | [('Mediterranean Shipping Company', 'founded_by', 'Gianluigi Aponte')] | yes |
+| R09a | Hapag-Lloyd created_from Hamburg America Line | [('Hapag-Lloyd', 'created_from', 'Hamburg America Line'), ('Hapag-Lloyd', 'created_from', 'Norddeutscher Lloyd')] | yes |
+| R09b | Hapag-Lloyd created_from Norddeutscher Lloyd | [('Hapag-Lloyd', 'created_from', 'Hamburg America Line'), ('Hapag-Lloyd', 'created_from', 'Norddeutscher Lloyd')] | yes |
+
+gold triples located in corpus: 9/9
+rule-based : recall 9/9  precision (lower bound) 9/9 = 1.00  [typed relation]
+co-occurrence baseline: recall 4/9  precision 4/62 = 0.06  [untyped pairs]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  29%|##8       | 57/199 [00:00<00:00, 566.39it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 1336.78it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\aniru\Downloads\nlp-investigation-system\nlp-investigation-system\src\eval\debug_query.py", line 17, in <module>
+    print(f"\nSUB-QUESTION  '{s['text']}'\n  searched as: '{s['searched']}'"); show(s["results"])
+                                                                               ~~~~^^^^^^^^^^^^^^
+  File "C:\Users\aniru\Downloads\nlp-investigation-system\nlp-investigation-system\src\eval\debug_query.py", line 13, in <lambda>
+    show = lambda rs, n=6: [print(f"   {i+1}. {flag(r)}{r['source']} ({r['location']}): {r['text'][:110]}...") for i, r in enumerate(rs[:n])]
+                            ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u02c8' in position 64: character maps to <undefined>
+M06: How many years passed between the opening of the Suez Canal and the opening of the Panama Canal?
+plan rules: ['between_A_and_B'] ops: ['year_diff'] agree: False
+
+SUB-QUESTION  'opening of the Suez Canal?'
+  searched as: 'opening of the Suez Canal?'
+   1. wiki_Suez_Canal.html (Construction by the Suez Canal Company): In 1854 and 1856, Ferdinand de Lesseps obtained a concession from Sa'id Pasha , the Khedive of Egypt and Sudan...
+   2. wiki_Suez_Canal.html (Environmental impact): The opening of the canal created the first salt-water passage between the Mediterranean Sea and the Red Sea. A...
+   3. wiki_Suez_Canal.html (Navigation): Ballah during transit USS America (CV-66) , an American aircraft carrier in the Suez Canal Container ship Hanj...
+   4. wiki_Suez_Canal.html (intro): It was designed by Alois Negrelli without locks ; seawater flows freely through it. In general, the water in t...
+   5. wiki_Panama_Canal.html (US control and handover to Panama, 1914–1999): The Canal began operations on 15 August, 1914. A few months later the inauguration ceremonies of the expositio...

@@ -1,0 +1,2 @@
+{"_example": true, "claim": "The Panama Canal opened in 1914.", "label": true, "fault": "-"}
+{"_example": true, "claim": "The Panama Canal opened in 1904.", "label": false, "fault": "year"}

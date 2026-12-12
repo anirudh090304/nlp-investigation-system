@@ -1,0 +1,9 @@
+{"id": "E06", "phrase": "Shoei Kisen Kaisha", "subject": "Ever Given", "relation": "owned_by", "object": "Shoei Kisen Kaisha"}
+{"id": "R01", "phrase": "Al-Jasrah , which is owned by Hapag Lloyd", "subject": "Al-Jasrah", "relation": "owned_by", "object": "Hapag Lloyd"}
+{"id": "R02", "phrase": "operated by container transportation and shipping company Evergreen Marine", "subject": "Ever Given", "relation": "operated_by", "object": "Evergreen Marine"}
+{"id": "R04", "phrase": "Iran -backed Zaydi Shia Islamist militant organization", "subject": "Houthi", "relation": "backed_by", "object": "Iran"}
+{"id": "R06", "phrase": "owned by A.P. Moller Singapore Pte. Ltd.", "subject": "Maersk Hangzhou", "relation": "owned_by", "object": "A.P. Moller Singapore Pte. Ltd"}
+{"id": "R07", "phrase": "acquired a 49% minority stake in Spinelli Group", "subject": "Hapag-Lloyd", "relation": "acquired", "object": "Spinelli Group"}
+{"id": "R08", "phrase": "founded by Italian entrepreneur Gianluigi Aponte", "subject": "Mediterranean Shipping Company", "relation": "founded_by", "object": "Gianluigi Aponte"}
+{"id": "R09a", "phrase": "merger of Hamburg America Line", "subject": "Hapag-Lloyd", "relation": "created_from", "object": "Hamburg America Line"}
+{"id": "R09b", "phrase": "merger of Hamburg America Line", "subject": "Hapag-Lloyd", "relation": "created_from", "object": "Norddeutscher Lloyd"}

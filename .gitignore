@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+data/cache/
+data/store.db
+data/raw/
+data/nli/
+*.zip
+project_state.zip
+data/grid/

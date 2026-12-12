@@ -1,0 +1,13 @@
+pymupdf
+beautifulsoup4
+pandas
+numpy
+requests
+scikit-learn
+sentence-transformers
+faiss-cpu
+spacy
+streamlit
+networkx
+lxml
+joblib

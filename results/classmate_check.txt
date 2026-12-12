@@ -1,0 +1,42 @@
+Please check each answer against the source (Wikipedia page or UNCTAD Review of Maritime Transport 2024). Reply OK or WRONG for each number.
+
+1. Q: Which EU naval mission was launched on 19 February 2024?
+   A: Operation Aspides
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'launched Operation Aspides'}]]
+
+2. Q: What is the length overall of Ever Given?
+   A: 399.94 metres
+   Evidence phrase: [[{'doc': 'EverGiven', 'phrase': '399.94 metres'}]]
+
+3. Q: How much did the Red Sea crisis contribute to the rise in container freight rates?
+   A: 148 percentage points of the cumulative 120 per cent increase in the China Containerized Freight Index
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'contributing 148-percentage points'}]]
+
+4. Q: Why is the Bab-el-Mandeb strait strategically important?
+   A: It links the Indian Ocean with the Mediterranean via the Red Sea and Suez Canal
+   Evidence phrase: [[{'doc': 'Bab', 'phrase': 'strategic link between the Indian Ocean and the Mediterranean Sea'}]]
+
+5. Q: What did the Houthis do after the Gaza ceasefire took effect on 10 October 2025?
+   A: They halted attacks on international shipping and Israel
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'halted their attacks on international shipping and on Israel after the Gaza peace plan went into effect on 10 October 2025'}]]
+
+6. Q: What capacity loss did Maersk estimate in May 2024?
+   A: 15-20 percent across the industry
+   Evidence phrase: [[{'doc': 'Maersk', 'phrase': 'estimated the impact as a capacity loss of 15–20 percent'}, {'doc': 'RedSea', 'phrase': 'estimated a capacity loss of 15–20 percent'}]]
+
+7. Q: Which two carriers form the Gemini Cooperation and what share does each provide?
+   A: Maersk 60% and Hapag-Lloyd 40%
+   Evidence phrase: [[{'doc': 'Maersk', 'phrase': 'Maersk is to provide 60% and Hapag-Lloyd 40%'}]]
+
+8. Q: Which company acquired a 49% stake in Spinelli Group?
+   A: Hapag-Lloyd
+   Evidence phrase: [[{'doc': 'Hapag', 'phrase': 'acquired a 49% minority stake in Spinelli Group'}]]
+
+9. Q: Which holds the larger share of global container capacity, Maersk or MSC, and by how many points?
+   A: MSC (21.2%) over Maersk (14.8%): 6.4 points (figures from different dates)
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'Maersk, which holds about 14.8% of the market share'}], [{'doc': 'MSC', 'phrase': 'controlling 21.2% of global container capacity'}]]
+
+10. Q: Roughly how much trade value was stranded in total while Ever Given blocked the canal?
+   A: About $60 billion (about $10 billion per day for six days)
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'blocked the Suez Canal for six days, causing around $10 billion in goods per day'}]]
+

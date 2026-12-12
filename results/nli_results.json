@@ -1,0 +1,31 @@
+{
+ "heldout": [
+  {
+   "model": "TF-IDF/overlap + LogReg",
+   "acc": 0.959,
+   "macro_f1": 0.956
+  },
+  {
+   "model": "Zero-shot NLI (pretrained)",
+   "acc": 0.723,
+   "macro_f1": 0.726
+  },
+  {
+   "model": "Fine-tuned NLI (ours)",
+   "acc": 0.995,
+   "macro_f1": 0.995
+  }
+ ],
+ "mnli": [
+  {
+   "model": "Zero-shot NLI (pretrained)",
+   "acc": 0.869,
+   "macro_f1": 0.868
+  },
+  {
+   "model": "Fine-tuned NLI (ours)",
+   "acc": 0.867,
+   "macro_f1": 0.867
+  }
+ ]
+}

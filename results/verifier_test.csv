@@ -1,0 +1,7 @@
+setting,variant,n,tp,fp,fn,tn,precision,recall,f1,reject_bad
+oracle,nli-only,89,25,2,17,45,0.926,0.595,0.725,0.957
+oracle,rules-only,89,30,8,12,39,0.789,0.714,0.75,0.83
+oracle,full,89,24,2,18,45,0.923,0.571,0.706,0.957
+retrieved,nli-only,89,24,2,9,54,0.923,0.727,0.814,0.964
+retrieved,rules-only,89,29,13,4,43,0.69,0.879,0.773,0.768
+retrieved,full,89,24,2,9,54,0.923,0.727,0.814,0.964
