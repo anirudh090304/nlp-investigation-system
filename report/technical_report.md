@@ -183,7 +183,7 @@ For each question the system builds an evidence report with sections for support
 
 **Genuine contradictions vs reporting differences.** The system labels each conflicting pair automatically by comparing the years, entities and wording of the two statements. For example, for "Why did ships avoid the Suez Canal in 2024?" it labels 43% vs 76% as period\_difference (2023 vs 2023–2024), not as a contradiction. The Ever Given claim ($916 million, later about $600 million) is a change over time, not a contradiction. The Suez trade share (8% vs 10%) and the Cape detour (6,000 vs 3,000 nautical miles) come from different sources, years and route definitions, so they are reported as conflicting evidence with that difference stated, not as one source being wrong.
 
-The verifier checks each claim against the evidence by combining three signals: the fine-tuned NLI model, rule checks (numbers, years, dates, entities and direction words must match the evidence), and lexical overlap. An answerability score decides whether to answer or abstain.
+The verifier checks each claim against the evidence by combining four independent mechanisms: the fine-tuned NLI model; a numeric check (every number within 3% and every year must occur in the evidence); an entity check (every named entity must occur, allowing plurals and spelling variants); and binding checks ("owned by" / "operated by" relations and number–entity pairs must match the evidence). Lexical overlap is used in the rules-only ablation. An answerability score decides whether to answer or abstain.
 
 **v2 thresholds:** entailment τe = 0.7, contradiction τc = 0.3, lexical = 0.6, answerability τa = 0.55 (dev F1 0.844).
 
