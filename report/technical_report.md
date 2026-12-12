@@ -261,7 +261,7 @@ Dense retrieval improves as chunks shrink, which fits the hypothesis that the em
 | F12 | CSV rows slightly hurt ranking (MRR −0.015 to −0.03) | Table rows match query words but answer other questions | Open |
 | F13 | No computed inference for 5/5 calculation queries | Sub-question misses the needed sentence (M06: 1869 not retrieved) | Open; system abstains |
 | F14 | Verifier refuses 11/42 true claims | Strict thresholds favour precision | Trade-off accepted |
-| F15 | App test: "Maersk controls 21.2% of global container capacity" was SUPPORTED (entail 0.999), but 21.2% is MSC's share | The v2 union evidence window joined sentences from the MSC and Maersk passages; "It ... controlling 21.2%" then followed a Maersk sentence, so NLI and the entity check both passed. Same entity-binding weakness as the missed direction claim in the fresh test | Open; fix: bind each number to the entity of its own sentence and do not join passages from different documents |
+| F15 | App test: "Maersk controls 21.2% of global container capacity" was SUPPORTED (entail 0.999), but 21.2% is MSC's share | The v2 union evidence window joined sentences from the MSC and Maersk passages; "It ... controlling 21.2%" then followed a Maersk sentence, so NLI entailed it (0.999). The rules did not catch it: the entity check skips a plain capitalised first word such as "Maersk" (a documented blind spot), and the swap-binding check needs at least two entities in the claim | Open; fix: bind each number to the entity of its own sentence and do not join passages from different documents |
 
 **Limitations:**
 
