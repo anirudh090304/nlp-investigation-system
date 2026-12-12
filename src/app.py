@@ -111,7 +111,7 @@ with tab_rel:
         if ent.strip():
             rows = db.execute("SELECT subject, relation, object, source, sentence FROM relations WHERE subject LIKE ? OR object LIKE ? LIMIT 40",
                               (f"%{ent.strip()}%", f"%{ent.strip()}%")).fetchall()
-            st.table([dict(subject=r[0], relation=r[1], object=r[2], source=r[3]) for r in rows]) if rows else st.info("no relation found")
+            _ = st.table([dict(subject=r[0], relation=r[1], object=r[2], source=r[3]) for r in rows]) if rows else st.info("no relation found")
             for r in rows[:5]:
                 st.caption(r[4])
         st.caption("relations per type: " + ", ".join(f"{a}={b}" for a, b in db.execute("SELECT relation, COUNT(*) FROM relations GROUP BY relation")))

@@ -61,3 +61,4 @@ so its test score is optimistic; the unbiased number is the fresh-claims run (20
 - Independent check: classmate Shruthi checked 10 test reference answers against the sources: 10/10 correct.
 - Tested the app (Ask, Compare, Upload, ingest of a new TXT file).
 - Claude rebuilt the technical report from my measured outputs; I filled in my name and links and checked the numbers against my terminal output.
+- 12 Dec 2026: Found a display bug in the Entities tab during app testing (Streamlit printed internal object text). Claude suggested assigning the expression to _; I applied and verified the fix.
