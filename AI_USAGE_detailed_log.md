@@ -62,3 +62,5 @@ so its test score is optimistic; the unbiased number is the fresh-claims run (20
 - Tested the app (Ask, Compare, Upload, ingest of a new TXT file).
 - Claude rebuilt the technical report from my measured outputs; I filled in my name and links and checked the numbers against my terminal output.
 - 12 Dec 2026: Found a display bug in the Entities tab during app testing (Streamlit printed internal object text). Claude suggested assigning the expression to _; I applied and verified the fix.
+
+- 13 Dec 2026: Added 9 held-out test queries (E11-E13, S11-S12, T12-T14, R10) after all tuning, so that 56 test queries (more than 50) are kept separate from tuning. Claude drafted them from sentences seen in the app; the validation script caught 2 wrong source pages (MSC instead of Maersk), which were fixed. Removed the two app-test uploads, rebuilt the index (29 documents, 1,442 chunks) and re-ran all test evaluations once.

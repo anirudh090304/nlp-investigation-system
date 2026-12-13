@@ -8,7 +8,7 @@ Dec 12, 2026
 
 The system answers investigative questions about the 2023–2024 Red Sea / Suez shipping disruption from 29 sources in three formats, and reports evidence, contradictions and a verdict on each claim. No large language model is used. All numbers below were measured on the final corpus of 13 HTML pages, 1 PDF and 15 CSV tables, unless marked otherwise.
 
-- **Retrieval:** the tuned hybrid (auto) reaches Recall@5 0.821 on 42 held-out test queries, against 0.786 for BM25 alone. BM25 still ranks the first hit as well or better (MRR 0.636 vs 0.619).
+- **Retrieval:** the tuned hybrid (auto) reaches Recall@5 0.833 on 51 answerable held-out test queries, against 0.784 for BM25 alone, with the same first-hit ranking (MRR 0.644 vs 0.643).
 - **Trained model:** an NLI cross-encoder (MiniLM) was fine-tuned on claim–evidence pairs built from the corpus, and compared against a logistic-regression baseline and the zero-shot model.
 - **Verifier:** the full verifier accepted no false claim (precision 1.000) and rejected all 47 false or fabricated test claims, at the cost of refusing 11 of 42 true claims (oracle setting). On 20 fresh claims written after tuning it reached precision 0.900 and rejected 9 of 10 false claims.
 - **Honest weaknesses:** the router does nothing in the final configuration; multi-step retrieval gives no gain overall; the system computed none of the 5 test calculations (it abstained instead of answering wrongly); the verifier v2 thresholds were fitted after seeing test errors.
@@ -93,27 +93,27 @@ f(q,D) is how often term q appears in D, |D| is the chunk length and avgdl the a
 
 ## Evaluation set and final test results
 
-The evaluation set has 62 queries: 15 dev (13 answerable, 2 unanswerable) for tuning and 47 test (42 answerable, 5 unanswerable) used once for the final numbers. They cover 7 types: exact, semantic, temporal, relational, multi-hop, contradiction and unanswerable.
+The evaluation set has 71 queries: 15 dev (13 answerable, 2 unanswerable) for tuning and 56 test (51 answerable, 5 unanswerable), kept separate from all tuning. Nine test queries (E11–E13, S11–S12, T12–T14, R10) were added on 13 December 2026, after every parameter was fixed, so that more than 50 test queries are held out; the final evaluation was then run once on all 56. They cover 7 types: exact, semantic, temporal, relational, multi-hop, contradiction and unanswerable.
 
 - **Gold evidence** is a phrase that must appear in a retrieved chunk, not a chunk id, so it stays valid when the chunk size changes. A script confirmed every phrase exists in the corpus (0 problems).
 - **Reference answers** were written from the source passages and re-checked against the source pages by the author. Independent check by a classmate: a classmate, Shruthi, checked a sample of 10 answerable test queries (every 4th, spread across query types) against the source pages on 12 December 2026 and confirmed all 10 (10/10). The remaining answers were verified by the author only.
 - **Bias caveat:** queries were written while reading the passages, so they share many words with the evidence. This favours BM25.
 
-### Final test results (42 answerable test queries, final corpus)
+### Final test results (51 answerable test queries, final corpus)
 
 | Mode | R@1 | R@3 | R@5 | R@10 | AllHit@5 | MRR | nDCG@10 | ms/query |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BM25 | 0.464 | 0.690 | 0.786 | 0.821 | 0.762 | **0.636** | 0.657 | 0.7 |
-| Dense (bge-small) | 0.298 | 0.560 | 0.631 | 0.810 | 0.595 | 0.498 | 0.522 | 14.7 |
-| Temporal | 0.464 | 0.655 | 0.774 | 0.786 | 0.738 | 0.634 | 0.630 | 1.0 |
-| Hybrid (equal weights) | 0.393 | 0.690 | 0.762 | 0.821 | 0.714 | 0.587 | 0.610 | 15.0 |
-| Auto (dev-tuned weights) | 0.452 | **0.702** | **0.821** | **0.857** | **0.810** | 0.619 | **0.657** | 15.1 |
+| BM25 | 0.480 | 0.706 | 0.784 | 0.833 | 0.765 | 0.643 | 0.669 | 0.9 |
+| Dense (bge-small) | 0.363 | 0.618 | 0.676 | 0.843 | 0.647 | 0.550 | 0.577 | 18.0 |
+| Temporal | 0.480 | 0.676 | 0.775 | 0.804 | 0.745 | 0.642 | 0.647 | 1.2 |
+| Hybrid (equal weights) | 0.441 | **0.745** | 0.804 | 0.853 | 0.765 | 0.627 | 0.654 | 20.0 |
+| Auto (dev-tuned weights) | **0.490** | 0.716 | **0.833** | **0.863** | **0.824** | **0.644** | **0.678** | 18.5 |
 
-Auto finds the evidence most often (Recall@5 0.821, AllHit@5 0.810); BM25 ranks the first hit slightly better. With 42 queries a gap of 0.02–0.05 is one or two queries, so neither side clearly wins on ranking. Equal-weight fusion is worse than BM25 alone, as the dev grid predicted.
+Auto finds the evidence most often (Recall@5 0.833, AllHit@5 0.824) and ranks the first hit as well as BM25 (MRR 0.644 vs 0.643). With 51 queries a gap of 0.02 is about one query, so the ranking difference is not meaningful. Equal-weight fusion has a higher Recall@5 than BM25 (0.804) but a lower MRR (0.627): the weaker dense ranking pulls good BM25 hits down, as the dev grid predicted.
 
-**Effect of adding the 15 CSV tables:** Recall@5 was unchanged, but MRR fell by 0.015–0.03 for every method (BM25 0.652 → 0.636, auto 0.635 → 0.619). Table rows such as "Capacity (TEU): 19,224" match query words but answer different questions.
+**Effect of adding the 15 CSV tables:** Recall@5 was unchanged, but MRR fell by 0.015–0.03 for every method on the earlier 42-query test set (BM25 0.652 → 0.636, auto 0.635 → 0.619). Table rows such as "Capacity (TEU): 19,224" match query words but answer different questions.
 
-**Per query type** (before the CSV tables, Recall@5 for auto): exact 1.0, temporal 1.0, relational 0.857, multi-hop 0.75, semantic 0.714, contradiction 0.4. Contradiction queries are the weakest because they need two passages that disagree.
+**Per query type** (Recall@5 for auto): exact 1.0, temporal 0.917, relational 0.875, semantic 0.778, multi-hop 0.75, contradiction 0.4. Contradiction queries are the weakest because they need two passages that disagree.
 
 ## Transformer models (Requirement C)
 
@@ -162,9 +162,9 @@ Multi-step retrieval gave no overall gain on the final corpus. A planner splits 
 
 | Group | n | Single AllHit | Multi AllHit | Single Recall | Multi Recall |
 | --- | --- | --- | --- | --- | --- |
-| Not decomposed | 30 | 0.867 | 0.867 | 0.867 | 0.867 |
+| Not decomposed | 39 | 0.872 | 0.872 | 0.872 | 0.872 |
 | Decomposed | 12 | 0.667 | 0.667 | 0.708 | 0.667 |
-| All | 42 | 0.810 | 0.810 | 0.821 | 0.810 |
+| All | 51 | 0.824 | 0.824 | 0.833 | 0.824 |
 
 All 5 multi-hop test queries with a gold calculation need more than one chunk, so the answer does depend on combining passages.
 
@@ -192,16 +192,16 @@ The verifier checks each claim against the evidence by combining four independen
 | Setting | Variant | Precision | Recall | F1 | False claims rejected |
 | --- | --- | --- | --- | --- | --- |
 | Oracle evidence | NLI only | 0.889 | 0.762 | 0.821 | 0.915 |
-| Oracle evidence | Rules only | 0.826 | **0.905** | **0.864** | 0.830 |
+| Oracle evidence | Rules only | 0.841 | **0.881** | **0.860** | 0.851 |
 | Oracle evidence | Full | **1.000** | 0.738 | 0.849 | **1.000** |
 | Retrieved evidence | NLI only | 0.903 | 0.824 | 0.862 | 0.945 |
 | Retrieved evidence | Rules only | 0.705 | 0.912 | 0.795 | 0.764 |
 | Retrieved evidence | Full | **1.000** | 0.794 | **0.885** | **1.000** |
 
 - The full verifier accepted no false claim and rejected all 47 false or fabricated claims: date 1/1, direction 5/5, entity 14/14, fabricated 5/5, number 19/19, year 3/3.
-- It buys safety, not F1: it refused 11 of 42 true claims with oracle evidence, and rules-only has the higher oracle F1 (0.864 vs 0.849).
+- It buys safety, not F1: it refused 11 of 42 true claims with oracle evidence, and rules-only has the higher oracle F1 (0.860 vs 0.849).
 - Adding the CSV tables lowered retrieved-setting recall of the full verifier from 0.848 to 0.794.
-- **Abstention:** the system answered 36 of 42 answerable questions and abstained on 2 of 5 unanswerable ones (mean answerability 0.75 vs 0.57).
+- **Abstention:** the system answered 44 of 51 answerable questions and abstained on 2 of 5 unanswerable ones (mean answerability 0.75 vs 0.57).
 
 **Caveat:** v2 was tuned after inspecting v1's test errors, so the 100% rejection rate is optimistic. Fresh claims written after tuning: 20 claims (10 true, 10 false) written after v2 was frozen, on facts not used in tuning (drafted with Claude, see AI\_USAGE.md).
 
@@ -252,7 +252,7 @@ Dense retrieval improves as chunks shrink, which fits the hypothesis that the em
 | F3 | Houthi page ingested with 0 chunks | The saved file was a copy of the wrong browser tab | Page downloaded by script; empty document 7 remains, harmless |
 | F4 | Houthi page missing from download | Wikipedia renamed the article | Downloaded under the new title |
 | F5 | Few chunks for table-heavy pages | Tables were skipped by the HTML parser | Tables exported as CSV (third format) |
-| F6 | Dense retrieval weak (R@5 0.50 at first) | Long chunks, weak on exact numbers and names | 128-word chunks and bge-small: R@5 0.631 |
+| F6 | Dense retrieval weak (R@5 0.50 at first) | Long chunks, weak on exact numbers and names | 128-word chunks and bge-small: R@5 0.676 |
 | F7 | Equal-weight hybrid worse than BM25 | Weaker dense ranking dragged BM25 down | Dense down-weighted on dev |
 | F8 | Latency identical for all modes | Every mode ran all retrievers | Each mode now runs only its retrievers |
 | F9 | Classifier accuracy 0.724 was inflated | A page's CSV tables stayed in training | Hold out page plus its tables: 0.429 |
@@ -265,7 +265,7 @@ Dense retrieval improves as chunks shrink, which fits the hypothesis that the em
 
 **Limitations:**
 
-- Small evaluation set: 13 dev and 42 answerable test queries, so small differences are not significant.
+- Small evaluation set: 13 dev and 51 answerable test queries, so small differences are not significant.
 - Queries share vocabulary with their evidence, which favours BM25.
 - NLI training claims are synthetic; verifier v2 thresholds were set after seeing test errors.
 - Relation extraction is rule-based and evaluated on 9 triples written with the rules.
@@ -277,14 +277,14 @@ Three ablations isolate the contribution of single components on the test split.
 
 | Component removed or isolated | With | Without | Effect |
 | --- | --- | --- | --- |
-| Dense retriever in hybrid (auto vs BM25 alone) | R@5 0.821, MRR 0.619 | R@5 0.786, MRR 0.636 | Dense adds recall, costs a little first-hit ranking and 14 ms per query |
+| Dense retriever in hybrid (auto vs BM25 alone) | R@5 0.833, MRR 0.644 | R@5 0.784, MRR 0.643 | Dense adds recall at equal first-hit ranking, for about 18 ms per query |
 | Router (per-type weights vs one weight set) | Same weights selected for every type | — | No effect in the final configuration |
-| Verifier components (full vs NLI only vs rules only, oracle evidence) | Full: precision 1.000, F1 0.849 | NLI only: 0.889 / 0.821; rules only: 0.826 / 0.864 | Combining checks removes all false accepts but lowers recall |
+| Verifier components (full vs NLI only vs rules only, oracle evidence) | Full: precision 1.000, F1 0.849 | NLI only: 0.889 / 0.821; rules only: 0.841 / 0.860 | Combining checks removes all false accepts but lowers recall |
 | Multi-step decomposition (decomposed queries) | AllHit 0.667, recall 0.667 | AllHit 0.667, recall 0.708 | No gain; helps cross-document questions (M04), hurts single-passage ones (T11) |
 
 ## Conclusions and recommendations
 
-The final configuration is 128-word chunks, bge-small embeddings with a flat FAISS index, BM25 plus a lightly weighted dense retriever, and the full verifier. It runs on a laptop CPU at about 15 ms per query for retrieval.
+The final configuration is 128-word chunks, bge-small embeddings with a flat FAISS index, BM25 plus a lightly weighted dense retriever, and the full verifier. It runs on a laptop CPU at about 18 ms per query for retrieval.
 
 - **Recommended for use:** BM25-anchored hybrid retrieval and the full verifier when a wrong answer is costly; rules-only verification when recall matters more.
 - **Do not rely on:** the router or multi-step arithmetic in their current form.
@@ -294,7 +294,7 @@ The final configuration is 128-word chunks, bge-small embeddings with a flat FAI
 
 Every number in this report can be regenerated with these commands (Windows, Python virtual environment active). The fine-tuned NLI model is downloaded from the link on the title page; the app is started as described in the README.
 
-**App test (12 December 2026).** All five tabs were tested: a question answered with cited UNCTAD evidence and an automatic period\_difference label; the five strategies compared with their latencies (BM25 1.1 ms, dense 36.9 ms); and a new TXT file uploaded and ingested without a rebuild ("added doc 30, 1 chunk, class: background"), then answered correctly with answerability 1.0. This test document is in the shipped database (30 documents, 1,443 chunks); all evaluation numbers above were measured before it was added.
+**App test (12 December 2026).** All five tabs were tested: a question answered with cited UNCTAD evidence and an automatic period\_difference label; the five strategies compared with their latencies (BM25 1.1 ms, dense 36.9 ms); and a new TXT file uploaded and ingested without a rebuild ("added doc 30, 1 chunk, class: background"), then answered correctly with answerability 1.0. This test document was removed again, and the final evaluation was run on the clean 29-document corpus (1,442 chunks).
 
 | Step | Command |
 | --- | --- |

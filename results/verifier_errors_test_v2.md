@@ -8,7 +8,7 @@
 
 ## T11 [oracle, true, fault=-] expected supported=True got unsupported
 - claim: Egypt closed the Suez Canal in 1967 after the Six-Day War and reopened it in 1975.
-- entail 0.01 contra 0.01 lexical 0.80 missing numbers [] missing entities [] binding []
+- entail 0.01 contra 0.00 lexical 0.80 missing numbers [] missing entities [] binding []
 - best evidence window: Egypt closed the canal at the beginning of the Six-Day War in 1967, and it remained closed until 1975. In 2016, expansion efforts widened the Ballah Bypass for 35 km (22 mi) to decrease the canal's transit time, nearly double daily capacity from 49 to 97 ships, and create a new terminal at the canal
 - CATEGORY: 
 
@@ -32,8 +32,8 @@
 
 ## M03 [oracle, true, fault=-] expected supported=True got unsupported
 - claim: Daily traffic through the Bab-el-Mandeb strait fell from 75 to 31 ships a day, while UNCTAD reports a 70% fall in Suez transits.
-- entail 0.00 contra 0.00 lexical 0.79 missing numbers [] missing entities [] binding []
-- best evidence window: As of May 2026, daily traffic through the strait was around 31 ships per day, as it had been since January 2024, remaining below the pre-war level of 75 ships per day. In 2023, container ships made up 43 per cent of the number of transits through the Suez Canal, with bulkers accounting for 19 per ce
+- entail 0.00 contra 0.00 lexical 0.42 missing numbers [] missing entities ['Bab'] binding []
+- best evidence window: As of May 2026, daily traffic through the strait was around 31 ships per day, as it had been since January 2024, remaining below the pre-war level of 75 ships per day. During the war on Iran by the United States and Israel , the Houthis threatened to escalate the conflict on 28 February 2026. A mont
 - CATEGORY: 
 
 ## M03 [retrieved, true, fault=-] expected supported=True got unsupported
@@ -74,7 +74,7 @@
 
 ## C03 [oracle, true, fault=-] expected supported=True got unsupported
 - claim: The Red Sea crisis page gives about 6,000 nautical miles of extra distance for rerouting, while UNCTAD gives 3,000 nautical miles for Shenzhen-Rotterdam.
-- entail 0.00 contra 0.00 lexical 0.41 missing numbers [] missing entities [] binding []
+- entail 0.00 contra 0.00 lexical 0.41 missing numbers ['3,000'] missing entities [] binding []
 - best evidence window: Arrivals at the Cape of Good Hope increased by 89 per cent. Rerouting vessels around Africa adds distance and extends transit times. A ship travelling from Shenzhen, China, to Rotterdam, Kingdom of the Netherlands, through the Suez Canal travels 10,000 nautical miles in about 31 days.
 - CATEGORY: 
 
@@ -86,8 +86,8 @@
 
 ## C04 [oracle, true, fault=-] expected supported=True got unsupported
 - claim: Egypt's compensation demand for the Ever Given blockage was first reported as $916 million and later cut down to $600 million.
-- entail 0.00 contra 0.00 lexical 0.60 missing numbers [] missing entities [] binding []
-- best evidence window: The vessel was impounded by the Egyptian government on 13 April 2021 for refusing to pay a reported $916 million in fees demanded by the government, including $300 million in "loss of reputation". The compensation claim was later cut down to $600 million. In early July 2021, the ship was released by
+- entail 0.02 contra 0.00 lexical 0.60 missing numbers [] missing entities [] binding []
+- best evidence window: , the ship ran aground in the Suez Canal , blocking the channel. The vessel was impounded by the Egyptian government on 13 April 2021 for refusing to pay a reported $916 million in fees demanded by the government, including $300 million in "loss of reputation". The compensation claim was later cut d
 - CATEGORY: 
 
 ## C06 [oracle, true, fault=-] expected supported=True got unsupported

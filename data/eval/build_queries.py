@@ -88,6 +88,17 @@ add("U05","test","unanswerable","What was Evergreen Marine's net profit in 2023?
 add("U06","test","unanswerable","How many ships passed around the Cape of Good Hope in 2025?","Not answerable from the corpus",[],absent=["ships passed around the cape"])
 add("U07","test","unanswerable","What is the container freight rate on the Shanghai-Rotterdam route in January 2026?","Not answerable from the corpus",[],absent=["shanghai-rotterdam"])
 
+# ---------------- ADDED 13 Dec 2026 (written after all tuning; held-out test only) ----------------
+add("E11","test","exact","On what date did Gamal Abdel Nasser nationalise the Suez Canal?","26 July 1956",[[g("Suez","nationalising the canal on 26 July 1956")]])
+add("E12","test","exact","How much container capacity did Maersk operate in 2013?","3.8 million TEU with over 600 vessels",[[g("Maersk","operated over 600 vessels with 3.8 million twenty-foot equivalent unit")]])
+add("E13","test","exact","What share of global TEU did Maersk hold in January 2021?","17%",[[g("Maersk","it held 17% of the global TEU")]])
+add("S11","test","semantic","Who designed the Suez Canal, and does it use locks?","Alois Negrelli; it has no locks",[[g("Suez","designed by Alois Negrelli without locks")]])
+add("S12","test","semantic","What new link between two seas did the opening of the Suez Canal create?","The first salt-water passage between the Mediterranean Sea and the Red Sea",[[g("Suez","created the first salt-water passage between the Mediterranean Sea and the Red Sea")]])
+add("T12","test","temporal","When did the Panama Canal begin operations?","15 August 1914",[[g("Panama","began operations on 15 August")]])
+add("T13","test","temporal","In which years did Ferdinand de Lesseps obtain the concession for the Suez Canal?","1854 and 1856",[[g("Suez","In 1854 and 1856, Ferdinand de Lesseps obtained a concession")]])
+add("T14","test","temporal","When did Maersk order ten Triple E class ships from Daewoo?","21 February 2011",[[g("Maersk","21 February 2011 Maersk ordered ten even larger container ships from Daewoo")]])
+add("R10","test","relational","What stake did Hapag-Lloyd take in Container Terminal Wilhelmshaven in April 2022?","30 percent",[[g("Hapag","taking ownership of a 30 percent stake in Container Terminal Wilhelmshaven")]])
+
 if __name__ == "__main__":
     db = sqlite3.connect("data/store.db")
     rows = db.execute("select d.path, c.text from chunks c join documents d using(doc_id)").fetchall()

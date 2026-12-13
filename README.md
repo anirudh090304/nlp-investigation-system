@@ -41,7 +41,7 @@ Optional: `set APP_DENSE=0` disables the embedding model (BM25 + temporal only).
 
 ## 5. Reproduce the experiments
 ```
-python data\eval\build_queries.py                      # validates the 62 evaluation queries against the corpus
+python data\eval\build_queries.py                      # validates the 71 evaluation queries against the corpus
 python -m src.eval.run_eval --split test               # retrieval baselines and router (Recall@k, MRR, nDCG, latency)
 python -m src.eval.grid                                # optimisation grid on DEV (chunk size, model, index, fusion weights)
 python -m src.eval.tune                                # fusion weights on DEV

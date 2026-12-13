@@ -22,7 +22,7 @@
 |---|---|---|
 | Ingestion (parsers, chunking, SHA-256 / MinHash deduplication, SQLite store) | Code | Ran ingestion; checked chunk counts and skipped duplicates; found the reference-list and wrong-file problems |
 | Retrieval (BM25 from scratch, dense, temporal, router, RRF hybrid) | Code | Ran searches and compared results by hand; ran the test evaluation |
-| Evaluation set (62 queries, gold evidence, reference answers) | Draft queries and answers | Script confirmed every evidence phrase is in the corpus; classmate checked 10 answers (10/10) |
+| Evaluation set (71 queries, incl. 9 test queries added after tuning, gold evidence, reference answers) | Draft queries and answers | Script confirmed every evidence phrase is in the corpus; classmate checked 10 answers (10/10) |
 | Optimisation grid and weight tuning | Code and analysis | Ran on the dev split; test split run once afterwards |
 | NLI data builder and Colab notebook | Code | Trained on Colab; fixed the dataset-name error; results 0.995 vs baseline 0.959 |
 | Multi-step retrieval, evidence report, verifier | Code | Ran the evaluations; inspected failing queries (T11, M04, M06) with the debug tool |

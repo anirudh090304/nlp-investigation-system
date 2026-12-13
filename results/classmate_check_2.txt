@@ -1,0 +1,130 @@
+Please check each answer against the source (Wikipedia page or UNCTAD Review of Maritime Transport 2024). Reply OK or WRONG for each number.
+
+1. Q: Which UN Security Council resolution condemned the Houthi attacks in January 2024?
+   A: Resolution 2722
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'Resolution 2722'}]]
+
+2. Q: Which ship did Houthi forces seize with a helicopter on 19 November 2023?
+   A: The car transporter Galaxy Leader
+   Evidence phrase: [[{'doc': 'Houthi', 'phrase': 'seize the car transporter Galaxy Leader'}]]
+
+3. Q: Who owns the container ship Ever Given?
+   A: Shoei Kisen Kaisha
+   Evidence phrase: [[{'doc': 'EverGiven', 'phrase': 'Shoei Kisen Kaisha'}]]
+
+4. Q: Which index grew about 120 per cent between October 2023 and June 2024?
+   A: China Containerized Freight Index
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'The China Containerized Freight Index'}]]
+
+5. Q: Which Houthi spokesperson claimed the attacks on MSC Alanya and MSC Palatium III?
+   A: Yahya Sarea
+   Evidence phrase: [[{'doc': 'Houthi', 'phrase': 'Sarea claimed responsibility for attacks on two Liberian-flagged vessels'}]]
+
+6. Q: What is the name of the cooperation launched by Hapag-Lloyd and Maersk in February 2025?
+   A: Gemini Cooperation
+   Evidence phrase: [[{'doc': 'Maersk', 'phrase': 'Gemini Cooperation'}]]
+
+7. Q: What effect do the Red Sea and Panama disruptions have on global consumer prices?
+   A: Global consumer price levels increase by 0.6 per cent by around the end of 2025
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'consumer price levels will increase by 0.6 per cent'}]]
+
+8. Q: How does rerouting around Africa change the demand for ships?
+   A: Increases global vessel demand by 3 per cent and container ship demand by 12 per cent
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'increases global vessel demand by 3 per cent and container ship demand by 12 per cent'}]]
+
+9. Q: Which type of ship makes up the largest share of Suez Canal transits?
+   A: Container ships, 43 per cent in 2023
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'container ships made up 43 per cent'}]]
+
+10. Q: How did the Red Sea crisis hurt the Egyptian economy?
+   A: Suez Canal revenue fell to $7.2 billion in 2023-24 from about $9.4 billion
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'declined to $7.2 billion for the 2023–24 financial year'}]]
+
+11. Q: What happened to the Israeli port of Eilat because of the Red Sea blockade?
+   A: Its activity fell by 85 percent and it declared bankruptcy in July 2024
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'port of Eilat declared bankruptcy'}]]
+
+12. Q: How many vessels had been attacked by February 2024?
+   A: 40 vessels
+   Evidence phrase: [[{'doc': 'Houthi', 'phrase': 'By February, 40 vessels had been attacked'}]]
+
+13. Q: When did the US halt its 2025 strikes on the Houthis?
+   A: 6 May 2025
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'On 6 May, the US halted its attacks on the Houthis'}]]
+
+14. Q: By how much did bulk vessel transits through Suez drop in the second quarter of 2024?
+   A: 97.8 per cent compared with the same period the year before
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'by 97.8 per cent in the second quarter of 2024'}]]
+
+15. Q: How many ships per day crossed the strait as of May 2026?
+   A: About 31 ships per day, below the pre-war 75
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'As of May 2026, daily traffic through the strait was around 31 ships per day'}]]
+
+16. Q: How long was the Suez Canal blocked in March 2021 and when was Ever Given freed?
+   A: Six days, freed on 29 March 2021
+   Evidence phrase: [[{'doc': 'EverGiven', 'phrase': 'She remained in place for six days before salvage crews freed her on 29 March 2021'}]]
+
+17. Q: How many ships passed through the Suez Canal per day on average in 2021?
+   A: 56 per day (more than 20,600 vessels)
+   Evidence phrase: [[{'doc': 'Suez', 'phrase': 'an average of 56 per day'}]]
+
+18. Q: When did Egypt close the Suez Canal after the Six-Day War and when did it reopen?
+   A: Closed in 1967, reopened in 1975
+   Evidence phrase: [[{'doc': 'Suez', 'phrase': 'closed the canal at the beginning of the Six-Day War in 1967, and it remained closed until 1975'}]]
+
+19. Q: Which group, backed by Iran, carried out the attacks on Red Sea shipping?
+   A: The Houthis
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'Iran -backed Zaydi Shia Islamist militant organization'}]]
+
+20. Q: Which carriers suspended their Red Sea traffic?
+   A: MSC, Maersk, CMA CGM, COSCO, Hapag-Lloyd and Evergreen
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'Major shipping companies suspended ship traffic through the Red Sea'}]]
+
+21. Q: Who owns the container ship Maersk Hangzhou?
+   A: A.P. Moller Singapore Pte. Ltd.
+   Evidence phrase: [[{'doc': 'Houthi', 'phrase': 'owned by A.P. Moller Singapore Pte. Ltd.'}]]
+
+22. Q: Who founded Mediterranean Shipping Company?
+   A: Gianluigi Aponte and Rafaela Aponte-Diamant
+   Evidence phrase: [[{'doc': 'MSC', 'phrase': 'founded by Italian entrepreneur Gianluigi Aponte'}]]
+
+23. Q: Which two companies merged in 1970 to form Hapag-Lloyd?
+   A: Hamburg America Line and Norddeutscher Lloyd
+   Evidence phrase: [[{'doc': 'Hapag', 'phrase': 'merger of Hamburg America Line'}]]
+
+24. Q: Is the fall in daily Bab-el-Mandeb traffic (pre-war 75 to 31 ships a day) larger or smaller than the 70% fall in Suez transits that UNCTAD reports?
+   A: Smaller: about 59% versus 70% (different strait, period and measure)
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'daily traffic through the strait was around 31 ships per day'}], [{'doc': 'UNCTAD', 'phrase': 'the number of transits through the Suez Canal were down 70 per cent'}]]
+
+25. Q: How many extra days and how much extra cost does a median container ship round trip incur going around the Cape instead of through Suez?
+   A: About 10 extra days (31 to 41) and about $0.7 million ($1.7M versus $1M)
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'travels 10,000 nautical miles in about 31 days'}, {'doc': 'UNCTAD', 'phrase': '13,000 nautical miles and takes about 41 days'}], [{'doc': 'UNCTAD', 'phrase': 'average $1 million through the Suez Canal compared to $1.7 million'}]]
+
+26. Q: How many years passed between the opening of the Suez Canal and the opening of the Panama Canal?
+   A: 45 years (1869 and 1914)
+   Evidence phrase: [[{'doc': 'Suez', 'phrase': 'Opened in 1869'}], [{'doc': 'Panama', 'phrase': 'opened the canal in 1914'}]]
+
+27. Q: Hapag-Lloyd was created from which two companies, and which of its ships was hit by a Houthi projectile in December 2023?
+   A: Hamburg America Line and Norddeutscher Lloyd; the Al-Jasrah
+   Evidence phrase: [[{'doc': 'Hapag', 'phrase': 'merger of Hamburg America Line'}], [{'doc': 'Houthi', 'phrase': 'Al-Jasrah , which is owned by Hapag Lloyd'}]]
+
+28. Q: How much extra distance does rerouting around Africa add, and do the sources agree?
+   A: Red Sea crisis page: about 6,000 nautical miles per rerouted ship; UNCTAD: 3,000 nautical miles for Shenzhen-Rotterdam (one specific route, one way).
+   Evidence phrase: [[{'doc': 'RedSea', 'phrase': 'each adding around 6,000 nautical miles'}], [{'doc': 'UNCTAD', 'phrase': '13,000 nautical miles and takes about 41 days'}]]
+
+29. Q: What compensation did Egypt demand for the Ever Given blockage?
+   A: First reported as $916 million, later cut to $600 million (restated over time).
+   Evidence phrase: [[{'doc': 'EverGiven', 'phrase': 'reported $916 million in fees'}], [{'doc': 'EverGiven', 'phrase': 'cut down to $600 million'}]]
+
+30. Q: How many vessels did the Houthis attack, and do the sources agree?
+   A: Houthi page: 40 vessels by February 2024; Red Sea crisis page: 178 vessels over two years. Different cut-off dates, so not a contradiction.
+   Evidence phrase: [[{'doc': 'Houthi', 'phrase': 'By February, 40 vessels had been attacked'}], [{'doc': 'RedSea', 'phrase': 'attacked 178 vessels'}]]
+
+31. Q: Do the sources agree on how many extra days the Cape route takes compared with Suez?
+   A: Yes: UNCTAD gives about 41 vs 31 days (10 extra days), the Red Sea crisis page says about ten extra days.
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': '13,000 nautical miles and takes about 41 days'}], [{'doc': 'RedSea', 'phrase': 'this route incurs an extra ten days'}]]
+
+32. Q: How much did Suez traffic fall, and do the sources agree on the size of the drop?
+   A: UNCTAD: Suez transits down 70% in June 2024 vs Dec 2023; Red Sea page: strait traffic 31/day vs 75 pre-war (about 59%) as of May 2026. Different strait, period and baseline.
+   Evidence phrase: [[{'doc': 'UNCTAD', 'phrase': 'the number of transits through the Suez Canal were down 70 per cent'}], [{'doc': 'RedSea', 'phrase': 'daily traffic through the strait was around 31 ships per day'}]]
+
