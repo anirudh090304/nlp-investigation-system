@@ -2,7 +2,7 @@
 
 Dec 12, 2026
 
-**Author:** Anirudh Jagirdar · **Course:** NLP · **Repository:** [github.com/anirudh090304/nlp-investigation-system](https://github.com/anirudh090304/nlp-investigation-system) · **Model download:** [nli\_model final.zip on Google Drive](https://drive.google.com/file/d/1XluArVTYTMMl6oevSBAN9N4_5-czGTTb/view?usp=sharing)
+**Name:** Anirudh Jagirdar · **Course:** NLP · **Repository:** [github.com/anirudh090304/nlp-investigation-system](https://github.com/anirudh090304/nlp-investigation-system) · **Model download:** [nli\_model final.zip on Google Drive](https://drive.google.com/file/d/1XluArVTYTMMl6oevSBAN9N4_5-czGTTb/view?usp=sharing)
 
 ## Summary
 
@@ -77,17 +77,13 @@ Four retrievers are combined by a query router and weighted fusion. BM25 is impl
 
 **BM25 score** of document D for query Q (k1 and b set in `bm25.py`):
 
-```latex
-\text{score}(D,Q)=\sum_{q\in Q}\text{IDF}(q)\cdot\frac{f(q,D)\,(k_1+1)}{f(q,D)+k_1\left(1-b+b\,\frac{|D|}{\text{avgdl}}\right)}
-```
+*score(D, Q) = Σ over q in Q of  IDF(q) · f(q,D) · (k1 + 1)  /  ( f(q,D) + k1 · (1 − b + b · |D| / avgdl) )*
 
 f(q,D) is how often term q appears in D, |D| is the chunk length and avgdl the average chunk length.
 
 **Weighted reciprocal-rank fusion**, where rank\_r(d) is the position of chunk d in retriever r's list and k is a constant set in `hybrid.py`:
 
-```latex
-\text{RRF}(d)=\sum_{r} \frac{w_r}{k+\text{rank}_r(d)}
-```
+*RRF(d) = Σ over retrievers r of  w\_r / (k + rank\_r(d))*
 
 **Router:** classifies each query as exact, temporal, semantic, relational, multi-hop or contradiction and picks retriever weights per type. After tuning on the dev split, the selected preset (light\_dense) uses the same weights for every type, so in the final configuration the router has no effect; the gain of auto over equal-weight hybrid comes from the weights alone.
 
@@ -309,4 +305,4 @@ Every number in this report can be regenerated with these commands (Windows, Pyt
 | Relation extraction | `python -m src.eval.run_relations` |
 | Failure list / one query | `python -m src.eval.failures` · `python -m src.eval.debug_query M06` |
 
-**AI usage.** Claude (Anthropic) generated most of the code scaffold, the parser fixes, the retrieval, evaluation and verifier code, the evaluation queries and drafts of this report. The author ran all code, checked outputs, chose the domain and sources, arranged a classmate check of all reference answers against the sources, and decided which results to report. Full log: `AI_USAGE.md`. No results were fabricated: every number comes from a command above, run on the author's machine or on Colab.
+**AI usage.** Claude (Anthropic) generated most of the code scaffold, the parser fixes, the retrieval, evaluation and verifier code, the evaluation queries and drafts of this report. Anirudh Jagirdar ran all code, checked outputs, chose the domain and sources, arranged a classmate check of all reference answers against the sources, and decided which results to report. Full log: `AI_USAGE.md`. No results were fabricated: every number comes from a command above, run on Anirudh Jagirdar's machine or on Colab.
