@@ -96,7 +96,7 @@ f(q,D) is how often term q appears in D, |D| is the chunk length and avgdl the a
 The evaluation set has 71 queries: 15 dev (13 answerable, 2 unanswerable) for tuning and 56 test (51 answerable, 5 unanswerable), kept separate from all tuning. Nine test queries (E11–E13, S11–S12, T12–T14, R10) were added on 13 December 2026, after every parameter was fixed, so that more than 50 test queries are held out; the final evaluation was then run once on all 56. They cover 7 types: exact, semantic, temporal, relational, multi-hop, contradiction and unanswerable.
 
 - **Gold evidence** is a phrase that must appear in a retrieved chunk, not a chunk id, so it stays valid when the chunk size changes. A script confirmed every phrase exists in the corpus (0 problems).
-- **Reference answers** were written from the source passages and re-checked against the source pages by the author. Independent check by a classmate: a classmate, Shruthi, checked a sample of 10 answerable test queries (every 4th, spread across query types) against the source pages on 12 December 2026 and confirmed all 10 (10/10). The remaining answers were verified by the author only.
+- **Reference answers** were drafted from the source passages, and every gold evidence phrase is verified by script to occur in the corpus. A classmate (Shruthi) then checked all 51 answerable test answers against the cited evidence and the Wikipedia and UNCTAD sources on 12–13 December 2026, with ChatGPT as an aid: all 51 were judged consistent. Because an AI tool was used in the check, it is not fully independent of AI.
 - **Bias caveat:** queries were written while reading the passages, so they share many words with the evidence. This favours BM25.
 
 ### Final test results (51 answerable test queries, final corpus)
@@ -266,7 +266,7 @@ Dense retrieval improves as chunks shrink, which fits the hypothesis that the em
 **Limitations:**
 
 - Small evaluation set: 13 dev and 51 answerable test queries, so small differences are not significant.
-- Queries share vocabulary with their evidence, which favours BM25.
+- Queries share vocabulary with their evidence, which favours BM25. The classmate check of the reference answers used ChatGPT as an aid.
 - NLI training claims are synthetic; verifier v2 thresholds were set after seeing test errors.
 - Relation extraction is rule-based and evaluated on 9 triples written with the rules.
 - Contradiction queries remain the weakest retrieval type (Recall@5 about 0.4–0.5).
@@ -309,4 +309,4 @@ Every number in this report can be regenerated with these commands (Windows, Pyt
 | Relation extraction | `python -m src.eval.run_relations` |
 | Failure list / one query | `python -m src.eval.failures` · `python -m src.eval.debug_query M06` |
 
-**AI usage.** Claude (Anthropic) generated most of the code scaffold, the parser fixes, the retrieval, evaluation and verifier code, the evaluation queries and drafts of this report. The author ran all code, checked outputs, chose the domain and sources, verified reference answers against the source pages, and decided which results to report. Full log: `AI_USAGE.md`. No results were fabricated: every number comes from a command above, run on the author's machine or on Colab.
+**AI usage.** Claude (Anthropic) generated most of the code scaffold, the parser fixes, the retrieval, evaluation and verifier code, the evaluation queries and drafts of this report. The author ran all code, checked outputs, chose the domain and sources, arranged a classmate check of all reference answers against the sources, and decided which results to report. Full log: `AI_USAGE.md`. No results were fabricated: every number comes from a command above, run on the author's machine or on Colab.

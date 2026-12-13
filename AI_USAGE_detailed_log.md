@@ -58,7 +58,7 @@ so its test score is optimistic; the unbiased number is the fresh-claims run (20
 - Batch 7 installed (leave-one-page-out classifier fix, relation rules). Ran classifier (0.429 vs 0.143) and relations (9/9 vs 4/9) myself.
 - Re-ran the NLI fine-tuning notebook on Colab. It failed on load_dataset("glue"); Claude identified the new Hugging Face naming and I changed it to "nyu-mll/glue". Results: fine-tuned 0.995 vs logistic regression 0.959 vs zero-shot 0.723.
 - Fresh verifier claims: Claude drafted 20 claims (10 true, 10 false) after the verifier was frozen; I ran them with --fresh: full verifier precision 0.90, 9/10 false claims rejected.
-- Independent check: classmate Shruthi checked 10 test reference answers against the sources: 10/10 correct.
+- Answer check: classmate Shruthi checked 10 test reference answers against the sources, with ChatGPT as an aid (10/10 consistent). On 13 Dec 2026 she checked all 51 answerable test answers the same way (51/51 consistent).
 - Tested the app (Ask, Compare, Upload, ingest of a new TXT file).
 - Claude rebuilt the technical report from my measured outputs; I filled in my name and links and checked the numbers against my terminal output.
 - 12 Dec 2026: Found a display bug in the Entities tab during app testing (Streamlit printed internal object text). Claude suggested assigning the expression to _; I applied and verified the fix.

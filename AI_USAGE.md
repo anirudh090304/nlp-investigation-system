@@ -12,7 +12,7 @@
 - Found and reported the failures that led to fixes: Wikipedia reference lists ranking in the top 5, the Houthi page saved from the wrong browser tab (0 chunks), the renamed Wikipedia page, the Colab GPU limit and the Hugging Face dataset-name error.
 - Reviewed the dev-split results and accepted the final configuration (128-word chunks, bge-small, flat index, BM25-weighted fusion) after Claude analysed the grid.
 - Ran the NLI fine-tuning on Colab and the fresh-claim verifier test.
-- Organised the independent check of 10 reference answers (classmate Shruthi: 10/10 correct).
+- Organised the classmate check of all 51 answerable test answers against the Wikipedia and UNCTAD sources (Shruthi, with ChatGPT as an aid: 51/51 consistent).
 - Tested the application end to end (ask, compare strategies, upload and ingest a new file).
 - Reviewed the numbers in the technical report against my own terminal outputs.
 
@@ -22,7 +22,7 @@
 |---|---|---|
 | Ingestion (parsers, chunking, SHA-256 / MinHash deduplication, SQLite store) | Code | Ran ingestion; checked chunk counts and skipped duplicates; found the reference-list and wrong-file problems |
 | Retrieval (BM25 from scratch, dense, temporal, router, RRF hybrid) | Code | Ran searches and compared results by hand; ran the test evaluation |
-| Evaluation set (71 queries, incl. 9 test queries added after tuning, gold evidence, reference answers) | Draft queries and answers | Script confirmed every evidence phrase is in the corpus; classmate checked 10 answers (10/10) |
+| Evaluation set (71 queries, incl. 9 test queries added after tuning, gold evidence, reference answers) | Draft queries and answers | Script confirmed every evidence phrase is in the corpus; classmate checked all 51 test answers against the sources, with ChatGPT as an aid (51/51 consistent) |
 | Optimisation grid and weight tuning | Code and analysis | Ran on the dev split; test split run once afterwards |
 | NLI data builder and Colab notebook | Code | Trained on Colab; fixed the dataset-name error; results 0.995 vs baseline 0.959 |
 | Multi-step retrieval, evidence report, verifier | Code | Ran the evaluations; inspected failing queries (T11, M04, M06) with the debug tool |

@@ -1,0 +1,36 @@
+1. Q: On what date did Gamal Abdel Nasser nationalise the Suez Canal?
+   A: 26 July 1956
+   Evidence phrase: [[{'doc': 'Suez', 'phrase': 'nationalising the canal on 26 July 1956'}]]
+
+2. Q: How much container capacity did Maersk operate in 2013?
+   A: 3.8 million TEU with over 600 vessels
+   Evidence phrase: [[{'doc': 'Maersk', 'phrase': 'operated over 600 vessels with 3.8 million twenty-foot equivalent unit'}]]
+
+3. Q: What share of global TEU did Maersk hold in January 2021?
+   A: 17%
+   Evidence phrase: [[{'doc': 'Maersk', 'phrase': 'it held 17% of the global TEU'}]]
+
+4. Q: Who designed the Suez Canal, and does it use locks?
+   A: Alois Negrelli; it has no locks
+   Evidence phrase: [[{'doc': 'Suez', 'phrase': 'designed by Alois Negrelli without locks'}]]
+
+5. Q: What new link between two seas did the opening of the Suez Canal create?
+   A: The first salt-water passage between the Mediterranean Sea and the Red Sea
+   Evidence phrase: [[{'doc': 'Suez', 'phrase': 'created the first salt-water passage between the Mediterranean Sea and the Red Sea'}]]
+
+6. Q: When did the Panama Canal begin operations?
+   A: 15 August 1914
+   Evidence phrase: [[{'doc': 'Panama', 'phrase': 'began operations on 15 August'}]]
+
+7. Q: In which years did Ferdinand de Lesseps obtain the concession for the Suez Canal?
+   A: 1854 and 1856
+   Evidence phrase: [[{'doc': 'Suez', 'phrase': 'In 1854 and 1856, Ferdinand de Lesseps obtained a concession'}]]
+
+8. Q: When did Maersk order ten Triple E class ships from Daewoo?
+   A: 21 February 2011
+   Evidence phrase: [[{'doc': 'Maersk', 'phrase': '21 February 2011 Maersk ordered ten even larger container ships from Daewoo'}]]
+
+9. Q: What stake did Hapag-Lloyd take in Container Terminal Wilhelmshaven in April 2022?
+   A: 30 percent
+   Evidence phrase: [[{'doc': 'Hapag', 'phrase': 'taking ownership of a 30 percent stake in Container Terminal Wilhelmshaven'}]]
+
